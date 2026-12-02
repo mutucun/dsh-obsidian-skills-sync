@@ -7,10 +7,10 @@ A DSH Host-only bundle that keeps the official [Obsidian Agent Skills](https://g
 All skill content synced by this plugin comes from the upstream repository:
 
 - Upstream: [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
-- License: [MIT](https://github.com/obsidianmd/obsidian-skills/blob/main/LICENSE)
+- Upstream license: [MIT](https://github.com/obsidianmd/obsidian-skills/blob/main/LICENSE)
 - Synced paths: `plugins/obsidian/skills/*`
 
-This repository contains only the DSH sync bundle. It does not claim authorship of the Obsidian skills; it downloads and installs the upstream files at the commit SHA recorded by this plugin.
+This repository contains only the DSH sync bundle. It does not claim authorship of the Obsidian skills; it downloads and installs the upstream files at the commit SHA recorded by this plugin. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the upstream license notice. The sync bundle itself is MIT licensed; see [LICENSE](LICENSE).
 
 ## Behavior
 

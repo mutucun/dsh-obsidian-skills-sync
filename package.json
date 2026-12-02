@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Sync the official Obsidian Agent Skills into DSH's shared skill directory.",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mutucun/dsh-obsidian-skills-sync.git"
@@ -19,7 +20,9 @@
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
   ],
   "dsh": {
     "bundle": {
