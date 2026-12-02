@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Obsidian Skills Sync",
+    "description": "Sync official Obsidian Agent Skills from GitHub into ~/.agents/skills. Checks the commit SHA on startup and every 30 minutes; replaces only its managed skill directories and keeps backups. Use /obsidian-skills-sync now, check, or status.",
+    "detail": "docs/DETAIL.md"
+  }
+}

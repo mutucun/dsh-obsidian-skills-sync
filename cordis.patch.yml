@@ -1,0 +1,11 @@
+- insert:
+    - id: obsidian-skills-sync
+      name: '@local/obsidian-skills-sync'
+      config:
+        repo: obsidianmd/obsidian-skills
+        ref: main
+        targetDir: ~/.agents/skills
+        intervalMinutes: 30
+        autoSync: true
+        syncOnStart: true
+        keepBackup: true

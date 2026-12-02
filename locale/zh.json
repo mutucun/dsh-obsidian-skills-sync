@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Obsidian 技能同步",
+    "description": "从 GitHub 同步官方 Obsidian Agent Skills 到 ~/.agents/skills。启动时与每 30 分钟检查提交 SHA；仅替换其管理的技能目录并保留旧版本备份。使用 /obsidian-skills-sync now、check、status。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
