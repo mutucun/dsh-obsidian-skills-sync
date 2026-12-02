@@ -4,6 +4,11 @@
   "private": true,
   "type": "module",
   "description": "Sync the official Obsidian Agent Skills into DSH's shared skill directory.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mutucun/dsh-obsidian-skills-sync.git"
+  },
+  "homepage": "https://github.com/mutucun/dsh-obsidian-skills-sync#readme",
   "exports": {
     ".": "./index.js",
     "./locale/*.json": "./locale/*.json",
