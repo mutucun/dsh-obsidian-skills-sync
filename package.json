@@ -1,5 +1,5 @@
 {
-  "name": "@local/obsidian-skills-sync",
+  "name": "@mutucn/obsidian-skills-sync",
   "version": "1.0.0",
   "private": true,
   "type": "module",

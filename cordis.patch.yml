@@ -1,6 +1,6 @@
 - insert:
     - id: obsidian-skills-sync
-      name: '@local/obsidian-skills-sync'
+      name: '@mutucn/obsidian-skills-sync'
       config:
         repo: obsidianmd/obsidian-skills
         ref: main
